@@ -10,7 +10,7 @@ import android.webkit.WebView;
 import android.webkit.WebViewClient;
 
 public class MainActivity extends Activity {
-    private static final String START_URL = "https://nextkeys-jr8m9n2r.manus.space/";
+    private static final String START_URL = "https://nextkeys-jr8m9n2r.manus.space/next-store.html";
     private WebView webView;
 
     @SuppressLint("SetJavaScriptEnabled")
